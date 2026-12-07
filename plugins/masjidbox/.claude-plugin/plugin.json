@@ -1,7 +1,7 @@
 {
   "name": "masjidbox",
   "displayName": "Masjidbox",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Find a masjid (mosque) by name or near a place, then read its prayer times, its jumu'ah times, its details or the donation campaign it runs. Times come from the masjid itself, or are calculated with its method when it publishes none, and every answer says which. Building on the Masjidbox API? Search its docs from your editor. Read-only, no account needed.",
   "author": {
     "name": "Masjidbox",
