@@ -3,6 +3,10 @@
     "masjidbox": {
       "type": "http",
       "url": "https://mcp.masjidbox.com/public"
+    },
+    "masjidbox-docs": {
+      "type": "http",
+      "url": "https://mcp.masjidbox.com/docs"
     }
   }
 }

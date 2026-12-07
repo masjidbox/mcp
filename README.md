@@ -51,11 +51,12 @@ claude mcp add --transport http masjidbox https://mcp.masjidbox.com/public
 
 **Claude Code plugin**
 
-`plugins/masjidbox` packages the public server as a Claude Code plugin. To use
-it before it is listed, add the server directly:
+`plugins/masjidbox` packages the public server and the docs server as a Claude
+Code plugin. To use them before it is listed, add the servers directly:
 
 ```sh
 claude mcp add --transport http masjidbox https://mcp.masjidbox.com/public
+claude mcp add --transport http masjidbox-docs https://mcp.masjidbox.com/docs
 ```
 
 **Cursor, VS Code and other clients** (`mcp.json`)
