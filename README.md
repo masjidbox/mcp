@@ -49,6 +49,15 @@ connector, then paste the URL.
 claude mcp add --transport http masjidbox https://mcp.masjidbox.com/public
 ```
 
+**Claude Code plugin**
+
+`plugins/masjidbox` packages the public server as a Claude Code plugin. To use
+it before it is listed, add the server directly:
+
+```sh
+claude mcp add --transport http masjidbox https://mcp.masjidbox.com/public
+```
+
 **Cursor, VS Code and other clients** (`mcp.json`)
 
 ```json
@@ -74,3 +83,9 @@ read or change, for 7 or 14 days. See
 - Privacy: https://masjidbox.com/privacy
 - Terms: https://masjidbox.com/terms
 - Support: support@masjidbox.com
+
+## License
+
+The files in this repository are under the [MIT License](LICENSE). The
+Masjidbox name and logo are not covered by it. The data the servers return is
+covered by the [terms](https://masjidbox.com/terms).

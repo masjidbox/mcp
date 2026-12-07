@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "masjidbox": {
+      "type": "http",
+      "url": "https://mcp.masjidbox.com/public"
+    }
+  }
+}
