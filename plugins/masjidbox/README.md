@@ -14,7 +14,7 @@ This plugin connects two hosted MCP servers.
 | --- | --- |
 | `find_masjid` | finds up to 5 masjids by name and town, or near a point |
 | `get_masjid` | a masjid's name, address, timezone, website and Masjidbox page |
-| `get_prayer_times` | today's athan, iqamah (when the masjid sets it) and sunrise times |
+| `get_prayer_times` | athan, iqamah (when the masjid sets it) and sunrise times for today, the next 7 days, this month or next month |
 | `get_jumuah_times` | the jumu'ah services of the next Friday |
 | `get_donation_campaign` | the donation campaign a masjid runs on Masjidbox, with the amount raised and the goal when published |
 
